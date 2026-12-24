@@ -6,3 +6,9 @@ Repositorio Publico de Eventos o Memorias
 
 ### Foro Publico:
 [Foro General](https://github.com/splaneacionrpacifico-hash/Sistema-Regional-de-Planeacion-Region-Pacifico/discussions)
+
+# Espacio de la Regional Pacifico
+- Choco
+- Valle del Cauca
+- Cauca
+- Nariño
