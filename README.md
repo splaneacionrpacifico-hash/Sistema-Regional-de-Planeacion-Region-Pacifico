@@ -1,4 +1,4 @@
-# Sistema-Regional-de-Planeaci-n-Regi-n-Pac-fico
+# Sistema-Regional-de-Planeacion-Region-Pacifico
 Repositorio Publico de Eventos o Memorias
 
 ### Encuentro 2026
