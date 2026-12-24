@@ -2,7 +2,7 @@
 Repositorio Publico de Eventos o Memorias
 
 ### Encuentro 2026
-https://github.com/splaneacionrpacifico-hash/Sistema-Regional-de-Planeacion-Region-Pacifico/tree/main/2026/Diciembre
+[Link encuentro](https://github.com/splaneacionrpacifico-hash/Sistema-Regional-de-Planeacion-Region-Pacifico/tree/main/2026/Diciembre)
 
 ### Foro Publico:
-https://github.com/splaneacionrpacifico-hash/Sistema-Regional-de-Planeacion-Region-Pacifico/discussions
+[Foro General](https://github.com/splaneacionrpacifico-hash/Sistema-Regional-de-Planeacion-Region-Pacifico/discussions)
